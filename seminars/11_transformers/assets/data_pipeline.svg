@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520">
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="#526675" /></marker>
+    <style>
+      text {font-family: Arial, sans-serif; fill: #243746; font-size: 17px;}
+      .title {font-size: 20px; font-weight: bold;}
+      .small {font-size: 15px;}
+      .code {font-family: monospace; font-size: 16px;}
+      .edge {fill: none; stroke: #526675; stroke-width: 2.5; marker-end: url(#arrow);}
+      .card {fill: #f2f6f8; stroke: #b8c8d2; stroke-width: 1.5; rx: 12;}
+    </style>
+  </defs>
+  <rect width="1200" height="520" fill="white" />
+  <text x="600" y="30" text-anchor="middle" class="title" font-family="Helvetica, sans-serif" font-size="20" fill="#243746" font-weight="bold">From timestamped listens to supervised examples</text>
+  <rect x="20" y="65" width="255" height="125" class="card" fill="#f2f6f8" stroke="#b8c8d2" stroke-width="1.5" rx="12" />
+  <text x="38" y="95" class="title" font-family="Helvetica, sans-serif" font-size="20" fill="#243746" font-weight="bold">Listening log</text>
+  <text x="38" y="125" class="code" font-family="Courier, monospace" font-size="16" fill="#243746">uid, item_id, timestamp</text>
+  <text x="38" y="150" class="small" font-family="Helvetica, sans-serif" font-size="15" fill="#243746">played_ratio_pct, is_organic</text>
+  <text x="38" y="175" class="small" font-family="Helvetica, sans-serif" font-size="15" fill="#243746">Repeated tracks are allowed.</text>
+  <path d="M278 128 H307" class="edge" fill="none" stroke="#526675" stroke-width="2.5" />
+  <rect x="315" y="65" width="255" height="125" class="card" fill="#f2f6f8" stroke="#b8c8d2" stroke-width="1.5" rx="12" />
+  <text x="333" y="95" class="title" font-family="Helvetica, sans-serif" font-size="20" fill="#243746" font-weight="bold">Positive, ordered events</text>
+  <text x="333" y="125" font-family="Helvetica, sans-serif" font-size="17" fill="#243746">Keep played ratio &gt; 50%.</text>
+  <text x="333" y="150" class="small" font-family="Helvetica, sans-serif" font-size="15" fill="#243746">One event per user/timestamp;</text>
+  <text x="333" y="175" class="small" font-family="Helvetica, sans-serif" font-size="15" fill="#243746">sort each user's history.</text>
+  <path d="M573 128 H602" class="edge" fill="none" stroke="#526675" stroke-width="2.5" />
+  <rect x="610" y="65" width="255" height="125" class="card" fill="#f2f6f8" stroke="#b8c8d2" stroke-width="1.5" rx="12" />
+  <text x="628" y="95" class="title" font-family="Helvetica, sans-serif" font-size="20" fill="#243746" font-weight="bold">Global time split</text>
+  <text x="628" y="125" class="code" font-family="Courier, monospace" font-size="16" fill="#243746">train:       t &lt; t1</text>
+  <text x="628" y="150" class="code" font-family="Courier, monospace" font-size="16" fill="#243746">validation: t1 &lt;= t &lt; t2</text>
+  <text x="628" y="175" class="code" font-family="Courier, monospace" font-size="16" fill="#243746">test:        t &gt;= t2</text>
+  <path d="M868 128 H897" class="edge" fill="none" stroke="#526675" stroke-width="2.5" />
+  <rect x="905" y="65" width="275" height="125" class="card" fill="#f2f6f8" stroke="#b8c8d2" stroke-width="1.5" rx="12" />
+  <text x="923" y="95" class="title" font-family="Helvetica, sans-serif" font-size="20" fill="#243746" font-weight="bold">Track vocabulary</text>
+  <text x="923" y="125" font-family="Helvetica, sans-serif" font-size="17" fill="#243746">Fit top-N tracks on train only.</text>
+  <text x="923" y="150" class="small" font-family="Helvetica, sans-serif" font-size="15" fill="#243746">Apply the same IDs 1..N to all splits.</text>
+  <text x="923" y="175" class="small" font-family="Helvetica, sans-serif" font-size="15" fill="#243746">Report the event coverage loss.</text>
+  <path d="M1042 193 V230 H300 V280" class="edge" fill="none" stroke="#526675" stroke-width="2.5" />
+  <path d="M1042 230 H900 V280" class="edge" fill="none" stroke="#526675" stroke-width="2.5" />
+  <rect x="30" y="288" width="540" height="166" fill="#edf7f5" stroke="#8bbab3" stroke-width="1.5" rx="12" />
+  <text x="50" y="320" class="title" font-family="Helvetica, sans-serif" font-size="20" fill="#243746" font-weight="bold">Train windows: at most H + 1 tracks</text>
+  <text x="50" y="349" class="code" font-family="Courier, monospace" font-size="16" fill="#243746">window = [17, 83, 17, 204]</text>
+  <text x="50" y="382" class="code" font-family="Courier, monospace" font-size="16" fill="#243746">SAS:  x = [17, 83, 17], y = [83, 17, 204]</text>
+  <text x="50" y="415" class="code" font-family="Courier, monospace" font-size="16" fill="#243746">BERT: x = [17, MASK, 17, 204], y[1] = 83</text>
+  <text x="50" y="440" class="small" font-family="Helvetica, sans-serif" font-size="15" fill="#243746">SAS: left PAD; BERT: right PAD. Ignore PAD targets.</text>
+  <rect x="630" y="288" width="540" height="166" fill="#fff5e9" stroke="#d8b283" stroke-width="1.5" rx="12" />
+  <text x="650" y="320" class="title" font-family="Helvetica, sans-serif" font-size="20" fill="#243746" font-weight="bold">Validation / test query</text>
+  <text x="650" y="349" font-family="Helvetica, sans-serif" font-size="17" fill="#243746">Use only the observed prefix, truncated to H tracks.</text>
+  <text x="650" y="382" font-family="Helvetica, sans-serif" font-size="17" fill="#243746">Target = first retained track in the next time period.</text>
+  <text x="650" y="415" font-family="Helvetica, sans-serif" font-size="17" fill="#243746">SAS reads the last track; BERT appends MASK.</text>
+  <text x="650" y="440" class="small" font-family="Helvetica, sans-serif" font-size="15" fill="#243746">Rank the same full selected catalog; allow repeats.</text>
+  <text x="600" y="490" text-anchor="middle" class="small" font-family="Helvetica, sans-serif" font-size="15" fill="#243746">Vocabulary fitting and gradient updates use training events only.</text>
+<polygon points="307,128 298,123 298,133" fill="#526675" /><polygon points="602,128 593,123 593,133" fill="#526675" /><polygon points="897,128 888,123 888,133" fill="#526675" /><polygon points="300,280 295,271 305,271" fill="#526675" /><polygon points="900,280 895,271 905,271" fill="#526675" /></svg>

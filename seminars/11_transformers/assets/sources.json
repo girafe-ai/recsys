@@ -1,0 +1,72 @@
+[
+  {
+    "file": "sasrec_architecture.png",
+    "source_url": "https://arxiv.org/pdf/1808.09781",
+    "citation": "Wang-Cheng Kang and Julian McAuley. Self-Attentive Sequential Recommendation. ICDM, 2018.",
+    "figure": 1,
+    "pdf_page": 1,
+    "crop_points": [
+      325,
+      154,
+      550,
+      330
+    ],
+    "operation": "Render original PDF figure without redrawing",
+    "sha256": "7b18afa89d73758f1ba3fcd3fb592f9c695b524a4d5405c17fb3cae0bc1f6a25"
+  },
+  {
+    "file": "data_pipeline.png",
+    "source_file": "data_pipeline.svg",
+    "citation": "Original diagram for Recommender Systems seminar 11.",
+    "operation": "Render the code-native SVG diagram",
+    "sha256": "79a096c0dc6476ed7f16ac4e3e3a9326ebe51deecc5b6af69886b71ac2ba72b1"
+  },
+  {
+    "file": "bert4rec_architectures.png",
+    "source_url": "https://arxiv.org/pdf/1904.06690",
+    "citation": "Fei Sun et al. BERT4Rec: Sequential Recommendation with Bidirectional Encoder Representations from Transformer. CIKM, 2019.",
+    "figure": 1,
+    "pdf_page": 3,
+    "crop_points": [
+      76,
+      75,
+      340,
+      274
+    ],
+    "description": "Panels (a) and (b): Transformer layer and BERT4Rec architecture.",
+    "operation": "Render original PDF figure without redrawing",
+    "sha256": "34a6458e738800d7cdc5efa8101a6cbe8022fe95b33814cbed0313cbbc52941b"
+  },
+  {
+    "file": "sasrec_attention_positions.png",
+    "source_url": "https://arxiv.org/pdf/1808.09781",
+    "citation": "Wang-Cheng Kang and Julian McAuley. Self-Attentive Sequential Recommendation. ICDM, 2018.",
+    "figure": 4,
+    "pdf_page": 9,
+    "crop_points": [
+      45,
+      45,
+      565,
+      163
+    ],
+    "description": "Average attention over positions on Beauty and MovieLens-1M.",
+    "operation": "Render original PDF figure without redrawing",
+    "sha256": "4b1b1b91ef828c6a0d50fea0381058e9f36745cbc5523bfb192ecddacd0ea8d9"
+  },
+  {
+    "file": "bert4rec_attention_heads.png",
+    "source_url": "https://arxiv.org/pdf/1904.06690",
+    "citation": "Fei Sun et al. BERT4Rec: Sequential Recommendation with Bidirectional Encoder Representations from Transformer. CIKM, 2019.",
+    "figure": 2,
+    "pdf_page": 7,
+    "crop_points": [
+      316,
+      414,
+      564,
+      643
+    ],
+    "description": "Selected layers and attention heads on Beauty.",
+    "operation": "Render original PDF figure without redrawing",
+    "sha256": "4af88b5d85a41aa7a080b0d7f58232034cf1bb0273f6d7f8170eeca10d10c915"
+  }
+]

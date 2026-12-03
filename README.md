@@ -21,5 +21,7 @@
 | 8 | Семинар | Нейроранжирование: DCN v2 и CatBoost на Criteo | [Ноутбук](seminars/08_dcn_neural_ranking/seminar.ipynb), [Drive / Colab](https://drive.google.com/file/d/1plkx161i1X0KdeuWV4F_lY5SkPGerUy_/view?usp=drivesdk), [Конспект](seminars/08_dcn_neural_ranking/dcn_notes.pdf) | — |
 | 9 | Лекция | Высоконагруженные рекомендательные системы | [Слайды](lectures/09_highload/slides.pdf) | — |
 | 9 | Семинар | Индексы, квантизация и шардирование | [Ноутбук](seminars/09_highload_recsys/seminar.ipynb), [Qdrant](seminars/09_highload_recsys/qdrant/how-to.md) | — |
+| 11 | Лекция | Последовательные рекомендации: YouTube DNN, DIN и Behavior Sequence Transformer | [Слайды (PDF)](lectures/11_sequential_recommendations/slides.pdf) | — |
+| 11 | Семинар | Последовательные рекомендации: SASRec и BERT4Rec на Yambda | [Ноутбук](seminars/11_transformers/seminar.ipynb), [Зависимости](seminars/11_transformers/requirements.txt), [Модели](seminars/11_transformers/models.py), [Обучение](seminars/11_transformers/training.py) | — |
 
 Материалы занятий хранятся в репозитории.
